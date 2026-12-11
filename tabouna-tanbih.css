@@ -30,6 +30,7 @@
 /* رابط الشغل: زرار نصي بمساحة لمس 44px زي باقي الأزرار */
 .tanbih-rabet{
   display:flex;align-items:center;justify-content:center;
-  min-height:var(--lams);margin-top:var(--m2);
+  /* flex:none + padding صريح: الـ flex الأب كان بيضغط الزرار لـ 43px */
+  flex:none;min-height:var(--lams);padding-block:4px;margin-top:var(--m2);
   font-weight:800;color:var(--dam);text-decoration:underline;
 }

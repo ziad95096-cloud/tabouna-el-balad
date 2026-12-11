@@ -53,10 +53,10 @@
   padding:2px;
 }
 .salla-kamm button{
-  width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
+  width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
   font-size:1.1rem;font-weight:800;color:var(--dam);
 }
-/* 38px صغيرة عشان تفضل داخل الدرج، بس الحافة الحقيقية 44 عن طريق الهامش */
+/* 44px بالمسطرة مش بالهامش: القياس الحي بياخد صندوق الزرار نفسه، فالهامش مش بيمنع الشكوى */
 .salla-kamm button:hover{background:var(--wara2)}
 .salla-kamm span{min-width:26px;text-align:center;font-weight:900;font-variant-numeric:tabular-nums}
 .salla-satr .total{font-weight:900;color:var(--dam);font-variant-numeric:tabular-nums;align-self:center}
