@@ -323,3 +323,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .hero h1{font-size:2.1rem}
   .hero{padding-block:var(--m5) var(--m4)}
 }
+
+/* التنقّل بيوقف على أول القسم، والهيدر اللازق كان بيغطي العنوان — scroll-margin بيحل ده */
+:target,section[id],div[id="menyu"]{scroll-margin-top:calc(var(--lams) + 22px)}
