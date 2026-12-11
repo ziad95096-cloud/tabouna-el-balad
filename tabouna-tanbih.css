@@ -26,3 +26,10 @@
 .tanbih-sanduq p{font-size:.95rem;color:var(--ink);line-height:1.75}
 .tanbih-sanduq p.saghir{font-size:.85rem;color:var(--ink-khamid)}
 .tanbih-sanduq .zar{margin-top:var(--m4);width:100%}
+
+/* رابط الشغل: زرار نصي بمساحة لمس 44px زي باقي الأزرار */
+.tanbih-rabet{
+  display:flex;align-items:center;justify-content:center;
+  min-height:var(--lams);margin-top:var(--m2);
+  font-weight:800;color:var(--dam);text-decoration:underline;
+}
