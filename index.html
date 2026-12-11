@@ -27,8 +27,37 @@
 <link rel="stylesheet" href="tabouna-salla.css">
 <link rel="stylesheet" href="tabouna-hagz.css">
 <link rel="stylesheet" href="tabouna-tanbih.css">
+<link rel="stylesheet" href="tabouna-haraka.css">
 </head>
 <body>
+
+<!-- الإنترو: اللوجو بينزل طاقية على دماغ راجل. كله CSS/SVG، ومدة الكل ١.٥ث -->
+<div class="intro" data-intro aria-hidden="true">
+  <div class="intro-ghilaf">
+    <svg class="intro-mashhad" viewBox="0 0 240 250" role="presentation" focusable="false">
+      <g class="intro-ragel">
+        <path class="intro-kotf" d="M22 248c0-46 44-72 98-72s98 26 98 72z"/>
+        <rect class="intro-ra2ba" x="103" y="132" width="34" height="56" rx="16"/>
+        <circle class="intro-ras" cx="120" cy="104" r="43"/>
+      </g>
+      <circle class="intro-nabda" cx="120" cy="64" r="48"/>
+      <g class="intro-taqiya">
+        <circle cx="120" cy="64" r="48" fill="#6E1220"/>
+        <circle cx="120" cy="64" r="44" fill="none" stroke="#F2B31C" stroke-width="2.4"/>
+        <circle cx="120" cy="64" r="39" fill="none" stroke="#F2B31C" stroke-width=".9" stroke-dasharray="2 4" opacity=".55"/>
+        <path d="M99 86c0-14 9-26 21-26s21 12 21 26z" fill="#F2B31C"/>
+        <path d="M112 86c0-8 4-14 8-14s8 6 8 14z" fill="#6E1220"/>
+        <rect x="95" y="86" width="50" height="5" rx="2.5" fill="#F2B31C"/>
+        <rect x="101" y="94" width="38" height="3" rx="1.5" fill="#C98D06"/>
+        <g fill="none" stroke="#FFD874" stroke-width="2.4" stroke-linecap="round">
+          <path d="M112 52c-3-4 3-7 0-11"/><path d="M120 48c-3-4 3-8 0-12"/><path d="M128 52c-3-4 3-7 0-11"/>
+        </g>
+      </g>
+    </svg>
+    <p class="intro-ism">طابونة البلد</p>
+    <p class="intro-wasf">مشويات · طواجن · بيتزا حجر</p>
+  </div>
+</div>
 
 
 <!-- أيقونات SVG بدل الإيموجي: الإيموجي بيطلع مربع فاضي على أجهزة كتير -->
@@ -81,17 +110,17 @@
   <section class="hero">
     <div class="wrap">
       <div class="hero-nass">
-        <span class="hero-kalma">منيو · سلة · حجز — كله شغال في صفحة واحدة</span>
-        <h1>من الطابونة<em>على السفرة</em></h1>
-        <p class="hero-lead">
+        <span class="hero-kalma" data-zuhr-hero>منيو · سلة · حجز — كله شغال في صفحة واحدة</span>
+        <h1 data-zuhr-hero>من الطابونة<em>على السفرة</em></h1>
+        <p class="hero-lead" data-zuhr-hero>
           مشويات على الفحم، طواجن فخار، وبيتزا على الحجر. المنيو كامل بأسعار زي السوق المصري،
           والسلة والحجز شغالين فعلاً عشان تجرب الصفحة زي ما هي.
         </p>
-        <div class="hero-actions">
+        <div class="hero-actions" data-zuhr-hero>
           <a class="zar zar-sufr tap" href="#menyu">شوف المنيو</a>
           <a class="zar zar-khat tap" href="#hagz" style="color:var(--sufr-fateh)">احجز ترابيزة</a>
         </div>
-        <p class="hero-hala">
+        <p class="hero-hala" data-zuhr-hero>
           <span class="nuqta" data-hala-nuqta></span>
           <span data-hala-nas>بنحسب المواعيد…</span>
         </p>

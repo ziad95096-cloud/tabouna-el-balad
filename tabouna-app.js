@@ -9,6 +9,7 @@ import { ersimMenyu } from "./tabouna-menu.js";
 import { bniSalla, zid } from "./tabouna-salla.js";
 import { bniHagz } from "./tabouna-hagz.js";
 import { bniTanbih, iftahTanbih, NUSUS } from "./tabouna-tanbih.js";
+import { bniIntro, harakatSuwar } from "./tabouna-intro.js";
 
 /* ---- ساعات العمل: الجدول + الحالة، من SA3AT ---- */
 
@@ -51,27 +52,41 @@ function hottJsonLd() {
   document.head.appendChild(tag);
 }
 
-/* ---- ظهور هادي للأقسام ---- */
+/* ---- دخول المحتوى: أقسام + صفوف منيو + هيرو بعد الإنترو ---- */
 
-function harakaZuhur() {
+function zaharAqsam() {
+  // الحركة اختيارية: لو المستخدم طالب حركة أقل، مفيش أي إخفاء للعناصر
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
   const muraqib = new IntersectionObserver(
     (madkhalat) => {
       madkhalat.forEach((m) => {
-        if (m.isIntersecting) {
-          m.target.style.opacity = "1";
-          m.target.style.transform = "none";
-          muraqib.unobserve(m.target);
-        }
+        if (!m.isIntersecting) return;
+        m.target.classList.add("zahar");
+        muraqib.unobserve(m.target);
       });
     },
     { rootMargin: "0px 0px -8% 0px" }
   );
+
+  // الأقسام: تأخير بسيط بين كل واحد والتاني
   document.querySelectorAll("[data-zuhur]").forEach((el, i) => {
-    el.style.opacity = "0";
-    el.style.transform = "translateY(14px)";
-    el.style.transition = `opacity .5s ease ${Math.min(i, 4) * 60}ms, transform .5s ease ${Math.min(i, 4) * 60}ms`;
+    el.classList.add("ibtida2");
+    el.style.transitionDelay = `${(i % 3) * 80}ms`;
     muraqib.observe(el);
+  });
+
+  // صفوف المنيو: بتدخل مع السكرول، والفرق بين الصفوف صغير عشان ماتبقاش بطيئة
+  document.querySelectorAll(".sinf").forEach((el, i) => {
+    el.classList.add("ibtida2");
+    el.style.transitionDelay = `${(i % 4) * 55}ms`;
+    muraqib.observe(el);
+  });
+
+  // الهيرو: بيدخل بعد الإنترو، بالتتابع
+  document.querySelectorAll("[data-zuhr-hero]").forEach((el, i) => {
+    el.classList.add("ibtida2");
+    setTimeout(() => el.classList.add("zahar"), 980 + i * 90);
   });
 }
 
@@ -95,6 +110,7 @@ function shabbik() {
 
 /* ---- بدء ---- */
 
+bniIntro();
 bniTanbih();
 ersimSa3at();
 hottJsonLd();
@@ -102,7 +118,8 @@ ersimMenyu({ alaIdafa: (id) => zid(id) });
 bniSalla();
 bniHagz();
 shabbik();
-harakaZuhur();
+zaharAqsam();
+harakatSuwar();
 
 // الحالة بتتحدث كل دقيقة، لو الصفحة مفتوحة وقت الفتح أو القفل
 setInterval(ersimSa3at, 60_000);
