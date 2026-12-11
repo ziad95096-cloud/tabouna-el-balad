@@ -19,7 +19,7 @@
 | `tabouna-asasy.css` | المتغيرات (ألوان، مسافات، مقاس اللمس) والهيدر والهيرو والفوتر |
 | `tabouna-menu.css` | شكل المنيو وشريط التصنيفات |
 | `tabouna-salla.css` | درج السلة وشريط الموبايل |
-| `tabouna-7agz.css` | شكل خطوات الحجز |
+| `tabouna-hagz.css` | شكل خطوات الحجز |
 | `tabouna-tanbih.css` | نافذة «ده نموذج» |
 | `tabouna-sa3at.js` | ساعات العمل + الحالة + مواعيد الحجز + JSON-LD |
 | `tabouna-3omla.js` | صيغة السعر الوحيدة |

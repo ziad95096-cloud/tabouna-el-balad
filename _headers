@@ -1,0 +1,19 @@
+# كاش: الملفات اللي اسمها فيه hash مش موجودة، فبنخلي المتصفح يسأل كل مرة
+# بدل ما يفضل شايل نسخة قديمة من غير ما نعرف. الأسابيع مش محتاجة أكتر من كده.
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+
+/*.css
+  Cache-Control: public, max-age=600, must-revalidate
+
+/*.js
+  Cache-Control: public, max-age=600, must-revalidate
+
+/assets/*
+  Cache-Control: public, max-age=604800
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
