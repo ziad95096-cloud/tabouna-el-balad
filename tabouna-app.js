@@ -99,11 +99,6 @@ function shabbik() {
       iftahTanbih(NUSUS.tawasul);
     })
   );
-  document.querySelectorAll("[data-zuhur-alam]").forEach((z) =>
-    z.addEventListener("click", () => {
-      document.querySelector("#menyu")?.scrollIntoView({ behavior: "smooth" });
-    })
-  );
   const sana = document.querySelector("[data-sana]");
   if (sana) sana.textContent = String(new Date().getFullYear());
 }

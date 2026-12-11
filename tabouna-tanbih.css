@@ -18,7 +18,7 @@
   transform:translateY(10px) scale(.98);transition:transform .22s;
 }
 .tanbih-sitar.fath .tanbih-sanduq{transform:none}
-.tanbih-3alam{
+.tanbih-alam{ /* الاسم في HTML و JS واحد: alam — الكلاس القديم كان 3alam ومكانش بيلاقي حاجة */
   width:52px;height:52px;border-radius:50%;background:var(--dam);color:var(--sufr);
   display:grid;place-items:center;font-size:1.5rem;margin-bottom:var(--m3);
 }
