@@ -31,10 +31,26 @@
 }
 @keyframes intro-zuhur{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
 
-/* الراجل: كتفين ورقبة ودماغ، لون كريمي على الدراب */
-.intro-kotf,.intro-ra2ba,.intro-ras{fill:#FFE9C9}
-.intro-ra2ba{fill:#F3D9B4}
-.intro-ras{transform-origin:120px 104px}
+/* الراجل: كتفين ورقبة وودان ودماغ، كريمي على الدراب.
+   الوش مرسوم بخطوط دراب بسيطة (حواجب، عينين، مناخير، شنب) عشان يبقى مقروء
+   كوش مش بيضة كريمي، وبنفس لغة اللوجو مش كرتون. */
+.intro-kotf,.intro-ras{fill:#FFE9C9}
+.intro-ra2ba,.intro-widn{fill:#F3D9B4}
+.intro-ras{transform-origin:120px 130px}
+.intro-wesh{transform-origin:120px 130px;animation:intro-wesh .3s ease .1s both}
+@keyframes intro-wesh{from{opacity:0}to{opacity:1}}
+.intro-hagib,.intro-mankhar,.intro-shanab,.intro-famm{
+  fill:none;stroke:#6E1220;stroke-linecap:round;stroke-linejoin:round;
+}
+.intro-hagib{stroke-width:3.6}
+.intro-mankhar{stroke-width:3}
+.intro-shanab{stroke-width:5}
+.intro-famm{stroke-width:2.4;opacity:.8}
+.intro-3en{fill:#6E1220}
+.intro-lam3a{fill:#FFF3DE}
+/* ظل خفيف تحت حافة الطاقية: بيخليها حاسة إنها قاعدة على الدماغ مش مرسومة فوقه */
+.intro-zil{fill:#E2BC8A;opacity:0;animation:intro-zil .3s ease .58s both}
+@keyframes intro-zil{from{opacity:0}to{opacity:.55}}
 
 /* الطاقية = اللوجو، بتنزل من فوق وتستقر على الدماغ */
 .intro-taqiya{
@@ -44,25 +60,45 @@
 @keyframes intro-nuzul{
   from{transform:translateY(-190px) rotate(-9deg) scale(.86);opacity:0}
   60%{opacity:1}
+  84%{transform:translateY(3px) scale(1.05,.94)} /* ضغطة ٦٪ لحظة ما تقعد */
   to{transform:none;opacity:1}
 }
 
 /* نبضة دايرة لحظة الاستقرار: بتحس إن الطاقية قفلت على الدماغ */
+/* الخط حوالين اللوجو بيتقفل: بيبدأ واسع وبيضيق لحد حافة الطاقية بالظبط */
 .intro-nabda{
   fill:none;stroke:var(--sufr);stroke-width:2;
-  transform-origin:120px 64px;opacity:0;
-  animation:intro-nabda .45s ease-out .66s both;
+  transform-origin:120px 74px;opacity:0;
+  animation:intro-nabda .52s cubic-bezier(.3,.9,.3,1) .62s both;
 }
 @keyframes intro-nabda{
-  0%{opacity:.85;transform:scale(.9)}
-  100%{opacity:0;transform:scale(1.55)}
+  0%{opacity:0;transform:scale(1.5)}
+  35%{opacity:.9}
+  72%{opacity:.9;transform:scale(1)}
+  100%{opacity:0;transform:scale(.98)}
+}
+
+/* دقيق طاير في الهوا: الحركة في الخلفية عشان الشاشة م تبقاش ساكنة،
+   وكل حبة دقيق بتطلع بسرعة وتأخير مختلف عشان م تتحركش كتلة واحدة */
+.intro-daqiq circle{
+  fill:#FFE9C9;opacity:0;
+  animation:intro-daqiq 2.6s ease-in-out infinite;
+}
+.intro-daqiq circle:nth-child(2n){animation-duration:3.1s;animation-delay:.35s}
+.intro-daqiq circle:nth-child(3n){animation-duration:2.2s;animation-delay:.7s}
+.intro-daqiq circle:nth-child(5n){animation-delay:1.1s}
+@keyframes intro-daqiq{
+  0%{opacity:0;transform:translate(0,12px)}
+  30%{opacity:.62}
+  70%{opacity:.34}
+  100%{opacity:0;transform:translate(8px,-30px)}
 }
 
 /* ضغطة صغيرة على الدماغ لحظة ما الطاقية تستقر */
 .intro-ras{animation:intro-daghit .26s ease .66s both}
 @keyframes intro-daghit{
   0%,100%{transform:scale(1,1)}
-  45%{transform:scale(1.04,.94)}
+  45%{transform:scale(1.03,.96)}
 }
 
 /* الاسم تحت */

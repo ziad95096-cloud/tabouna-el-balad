@@ -22,35 +22,60 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="tabouna-asasy.css?v=4">
-<link rel="stylesheet" href="tabouna-menu.css?v=4">
-<link rel="stylesheet" href="tabouna-salla.css?v=4">
-<link rel="stylesheet" href="tabouna-hagz.css?v=4">
-<link rel="stylesheet" href="tabouna-tanbih.css?v=4">
-<link rel="stylesheet" href="tabouna-haraka.css?v=4">
+<link rel="stylesheet" href="tabouna-asasy.css?v=5">
+<link rel="stylesheet" href="tabouna-menu.css?v=5">
+<link rel="stylesheet" href="tabouna-salla.css?v=5">
+<link rel="stylesheet" href="tabouna-hagz.css?v=5">
+<link rel="stylesheet" href="tabouna-tanbih.css?v=5">
+<link rel="stylesheet" href="tabouna-haraka.css?v=5">
 </head>
 <body>
 
 <!-- الإنترو: اللوجو بينزل طاقية على دماغ راجل. كله CSS/SVG، ومدة الكل ١.٥ث -->
 <div class="intro" data-intro aria-hidden="true">
   <div class="intro-ghilaf">
-    <svg class="intro-mashhad" viewBox="0 0 240 250" role="presentation" focusable="false">
+    <svg class="intro-mashhad" viewBox="0 0 240 280" role="presentation" focusable="false">
       <g class="intro-ragel">
-        <path class="intro-kotf" d="M22 248c0-46 44-72 98-72s98 26 98 72z"/>
-        <rect class="intro-ra2ba" x="103" y="132" width="34" height="56" rx="16"/>
-        <circle class="intro-ras" cx="120" cy="104" r="43"/>
+        <path class="intro-kotf" d="M30 280c0-50 40-76 90-76s90 26 90 76z"/>
+        <rect class="intro-ra2ba" x="108" y="166" width="24" height="56" rx="12"/>
+        <circle class="intro-widn" cx="72" cy="132" r="8"/>
+        <circle class="intro-widn" cx="168" cy="132" r="8"/>
+        <circle class="intro-ras" cx="120" cy="130" r="46"/>
+        <ellipse class="intro-zil" cx="120" cy="120" rx="39" ry="6"/>
+        <g class="intro-wesh">
+          <path class="intro-hagib" d="M93 116c6-5 14-5 19-1"/>
+          <path class="intro-hagib" d="M128 115c5-4 13-4 19 1"/>
+          <ellipse class="intro-3en" cx="103" cy="127" rx="5.6" ry="3.8"/>
+          <ellipse class="intro-3en" cx="137" cy="127" rx="5.6" ry="3.8"/>
+          <circle class="intro-lam3a" cx="104.6" cy="125.8" r="1.15"/>
+          <circle class="intro-lam3a" cx="138.6" cy="125.8" r="1.15"/>
+          <path class="intro-mankhar" d="M120 130v10c0 3 2 5 5 5"/>
+          <path class="intro-shanab" d="M96 149c8-9 17-8 24 0c7-8 16-9 24 0"/>
+          <path class="intro-famm" d="M112 161q8 5 16 0"/>
+        </g>
       </g>
-      <circle class="intro-nabda" cx="120" cy="64" r="48"/>
-      <g class="intro-taqiya">
-        <circle cx="120" cy="64" r="48" fill="#6E1220"/>
-        <circle cx="120" cy="64" r="44" fill="none" stroke="#F2B31C" stroke-width="2.4"/>
-        <circle cx="120" cy="64" r="39" fill="none" stroke="#F2B31C" stroke-width=".9" stroke-dasharray="2 4" opacity=".55"/>
-        <path d="M99 86c0-14 9-26 21-26s21 12 21 26z" fill="#F2B31C"/>
-        <path d="M112 86c0-8 4-14 8-14s8 6 8 14z" fill="#6E1220"/>
-        <rect x="95" y="86" width="50" height="5" rx="2.5" fill="#F2B31C"/>
-        <rect x="101" y="94" width="38" height="3" rx="1.5" fill="#C98D06"/>
-        <g fill="none" stroke="#FFD874" stroke-width="2.4" stroke-linecap="round">
-          <path d="M112 52c-3-4 3-7 0-11"/><path d="M120 48c-3-4 3-8 0-12"/><path d="M128 52c-3-4 3-7 0-11"/>
+      <g class="intro-daqiq" aria-hidden="true">
+        <circle cx="54" cy="236" r="3"/><circle cx="88" cy="192" r="2.6"/>
+        <circle cx="36" cy="176" r="2.4"/><circle cx="190" cy="228" r="3"/>
+        <circle cx="158" cy="184" r="2.6"/><circle cx="208" cy="162" r="2.2"/>
+        <circle cx="72" cy="146" r="2.2"/><circle cx="170" cy="138" r="2"/>
+        <circle cx="120" cy="106" r="1.8"/><circle cx="42" cy="212" r="2"/>
+        <circle cx="200" cy="198" r="2.4"/><circle cx="104" cy="248" r="2.2"/>
+        <circle cx="150" cy="252" r="2"/><circle cx="26" cy="146" r="1.8"/>
+      </g>
+      <circle class="intro-nabda" cx="120" cy="74" r="48"/>
+      <g class="intro-makan" transform="translate(0,2)">
+        <g class="intro-taqiya">
+          <circle cx="120" cy="64" r="48" fill="#6E1220"/>
+          <circle cx="120" cy="64" r="44" fill="none" stroke="#F2B31C" stroke-width="2.4"/>
+          <circle cx="120" cy="64" r="39" fill="none" stroke="#F2B31C" stroke-width=".9" stroke-dasharray="2 4" opacity=".55"/>
+          <path d="M99 86c0-14 9-26 21-26s21 12 21 26z" fill="#F2B31C"/>
+          <path d="M112 86c0-8 4-14 8-14s8 6 8 14z" fill="#6E1220"/>
+          <rect x="95" y="86" width="50" height="5" rx="2.5" fill="#F2B31C"/>
+          <rect x="101" y="94" width="38" height="3" rx="1.5" fill="#C98D06"/>
+          <g fill="none" stroke="#FFD874" stroke-width="2.4" stroke-linecap="round">
+            <path d="M112 52c-3-4 3-7 0-11"/><path d="M120 48c-3-4 3-8 0-12"/><path d="M128 52c-3-4 3-7 0-11"/>
+          </g>
         </g>
       </g>
     </svg>
@@ -373,6 +398,6 @@
   </div>
 </div>
 
-<script type="module" src="tabouna-app.js?v=4"></script>
+<script type="module" src="tabouna-app.js?v=5"></script>
 </body>
 </html>
